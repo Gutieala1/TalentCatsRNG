@@ -1,0 +1,15 @@
+# WEPPY sync data (auto-regenerated, do not commit)
+weppy-project-sync/
+
+# Roblox Studio lock files (created when a place is open)
+*.rbxl.lock
+*.rbxlx.lock
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Common editor files
+.vscode/
+*.swp
+*.swo
